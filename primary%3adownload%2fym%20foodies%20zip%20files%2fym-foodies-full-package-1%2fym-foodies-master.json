@@ -1,0 +1,18 @@
+
+{
+  "products":[
+    {"product_id":"SKU01","name":"Chicken Pastel","variant":"Regular","selling_price":100,"cost":80,"stock":10},
+    {"product_id":"SKU02","name":"Chicken Pastel","variant":"Spicy","selling_price":105,"cost":85,"stock":10},
+    {"product_id":"SKU05","name":"Fish Pastel Kagikit","variant":"Regular","selling_price":110,"cost":80,"stock":10},
+    {"product_id":"SKU06","name":"Fish Pastel Kagikit","variant":"Spicy","selling_price":115,"cost":85,"stock":10},
+    {"product_id":"SKU03","name":"Tinapayan Premium","variant":"Regular","selling_price":150,"cost":100,"stock":10},
+    {"product_id":"SKU04","name":"Tinapayan Premium","variant":"Spicy","selling_price":155,"cost":105,"stock":10}
+  ],
+  "orders":[],
+  "payment_methods":[
+    {"method":"GCash Wallet","details":"+639918628025"},
+    {"method":"Bank Transfer","details":"Your bank details"},
+    {"method":"Cash on Delivery","details":"Pay on delivery"}
+  ],
+  "delivery_areas":["Pagadian City","Labangan","Tukuran"]
+}
